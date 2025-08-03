@@ -2,6 +2,8 @@ import React from 'react'
 
 export default function App(){
     return (
-        <main><h1 className="text-5xl text-orange-500 font-bold">Welcome To Awards</h1></main>
+        <main>
+            <h1 className="text-5xl text-orange-500 font-bold">Welcome To Awards</h1>
+        </main>
     )
 }
