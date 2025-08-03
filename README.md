@@ -1,4 +1,8 @@
-# React + Vite
+# Following Javascript Mastery Tutorial
+
+Link [here](https://youtu.be/zA9r5zTllx4?si=i3a43ZLtQt5afL2D)
+
+## React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
