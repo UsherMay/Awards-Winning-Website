@@ -7,6 +7,7 @@ import AnimatedTitle from "./AnimatedTitle.jsx";
 gsap.registerPlugin(ScrollTrigger)
 
 function About(){
+
     useGSAP(()=>{
         const clipAnimation = gsap.timeline({
             scrollTrigger: {
@@ -33,8 +34,7 @@ function About(){
                     Welcome to Zentry
                 </h2>
 
-                <AnimatedTitle id='about'/>
-
+                <AnimatedTitle title="Disc<b>o</b>ver the world's <br/>largest sh<b>a</b>red <b>a</b>dventure" containerClass="mt-5 !text-black text-center"/>
 
                 <div className="about-subtext">
                     <p>The Game of The Games begins-your life, now an epic MMORPG</p>
