@@ -3,7 +3,7 @@ import Button from "./Button.jsx";
 import {TiLocationArrow} from "react-icons/ti";
 import {useGSAP} from "@gsap/react";
 import gsap from "gsap";
-import {ScrollTrigger} from "gsap/all";
+import {ScrollTrigger} from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -20,7 +20,7 @@ function Hero(){
     const nextVideoRef = useRef(null);
 
     function handleMiniVideoClick(){
-        setIsLoading(true);
+        setHasClicked(true);
         setCurrentIndex(upcomingVideoIndex);
     }
 
@@ -40,7 +40,7 @@ function Hero(){
 
     useGSAP(()=>{
         if(hasClicked){
-            gsap.set("#next-video", {visible:'visible'});
+            gsap.set("#next-video", {visibility:'visible'});
             gsap.to("#next-video",
                 {
                     transformOrigin: 'center center',
@@ -59,7 +59,9 @@ function Hero(){
                     ease: "power1.inOut",
                 })
         }
-    }, {dependencies:[currentIndex], revertOnUpdate: true});
+    },{dependencies: [currentIndex], revertOnUpdate: true} );
+    // {dependencies:[currentIndex], revertOnUpdate: true}
+    // [currentIndex]
 
 
     useGSAP(()=>{
