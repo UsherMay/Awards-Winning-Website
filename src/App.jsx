@@ -3,6 +3,7 @@ import Hero from "./components/Hero.jsx";
 import About from "./components/About.jsx";
 import NavBar from "./components/NavBar.jsx";
 import Features from "./components/Features.jsx";
+import Story from "./components/Story.jsx";
 
 export default function App(){
     return (
@@ -12,6 +13,7 @@ export default function App(){
             <Hero />
             <About />
             <Features />
+            <Story />
         </main>
     )
 }
