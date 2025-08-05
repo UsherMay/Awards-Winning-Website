@@ -68,6 +68,7 @@
         font-family: 'Zentry';
         font-feature-settings: 'ss01' on;
     }
+    @apply tracking-wide;
 }
 
 @utility hero-heading {
